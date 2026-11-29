@@ -3,7 +3,7 @@
 # Base images pinned by digest (Dependabot proposes updates). The build's
 # Java is the runtime's, below, and CI's: code compiled against a newer one
 # can call what the runtime does not have.
-FROM clojure:temurin-25-tools-deps@sha256:4f3c4256fcf8bfcb250cd4a8353af8f447368736dce7c5cdc80a3aba48c8b518 AS build
+FROM clojure:temurin-25-tools-deps@sha256:c23ebf7419301abfac14708b440f6048c9a8c023e147e2fc7190ca65602cebd2 AS build
 WORKDIR /src
 COPY deps.edn build.clj ./
 RUN clojure -P && clojure -T:build clean
